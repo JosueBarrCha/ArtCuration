@@ -3,30 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Archivo de Inspiración</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="color-scheme" content="dark">
+  <title>ArtCuration — Archivo visual</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-  <h1>Archivo</h1>
-  <p>Reels que estudio y analizo</p>
-</header>
-
-<main>
-  <section id="grid" class="grid"></section>
-</main>
-
-<!-- Modal -->
-<div id="modal" class="modal">
-  <div class="modal-content">
-    <span id="close">&times;</span>
+  <header class="masthead">
+    <a class="wordmark" href="./">artcuration<span>.</span></a>
+    <span class="edition">Archivo personal / 01</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="heading">
+      <p class="eyebrow">Colección audiovisual</p>
+      <h1 id="heading">Archivo visual<span>.</span></h1>
+      <p>Una colección de referencias para observar, estudiar y volver a mirar.</p>
+    </section>
+    <section aria-labelledby="collection">
+      <div class="section-heading">
+        <h2 id="collection">Referencias</h2>
+        <span id="count"></span>
+      </div>
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+  <footer>ArtCuration <span>Archivo en construcción</span></footer>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <h2 id="modal-title"></h2>
+      <button id="close" type="button" aria-label="Cerrar">×</button>
+    </div>
     <div id="modal-embed"></div>
-  </div>
-</div>
-
-<script src="script.js"></script>
-<script async src="https://www.instagram.com/embed.js"></script>
-
+    <a id="original" target="_blank" rel="noopener noreferrer">Ver publicación original ↗</a>
+  </dialog>
+  <script src="script.js"></script>
 </body>
 </html>
